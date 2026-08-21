@@ -1,0 +1,6 @@
+{
+  "name": "DrupalForge",
+  "description": "Enterprise Drupal support, maintenance, optimization, and scalable development.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
